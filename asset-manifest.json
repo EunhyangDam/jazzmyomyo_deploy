@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/jazzmyomyo_deploy/static/css/main.4e0f4bbd.css",
+    "main.js": "/jazzmyomyo_deploy/static/js/main.e9689499.js",
+    "static/js/453.c86ac780.chunk.js": "/jazzmyomyo_deploy/static/js/453.c86ac780.chunk.js",
+    "static/media/tv_bg_edit.png": "/jazzmyomyo_deploy/static/media/tv_bg_edit.97cb5c9ab9e60bf83f72.png",
+    "static/media/bg-image.png": "/jazzmyomyo_deploy/static/media/bg-image.21a97371e0cd458aeab4.png",
+    "static/media/doll_01_2.png": "/jazzmyomyo_deploy/static/media/doll_01_2.f3cdb8dd3fb6eab189cc.png",
+    "static/media/tape.jpg": "/jazzmyomyo_deploy/static/media/tape.17bd4acc88c7433b0de8.jpg",
+    "static/media/background.jpg": "/jazzmyomyo_deploy/static/media/background.59e6abf7402d91f3d1f0.jpg",
+    "static/media/묘묘.png": "/jazzmyomyo_deploy/static/media/묘묘.3422a3708dbd8b3a46dd.png",
+    "static/media/lp_img_400.png": "/jazzmyomyo_deploy/static/media/lp_img_400.8cce190ebaa0b888f444.png",
+    "static/media/hero_bg.jpg": "/jazzmyomyo_deploy/static/media/hero_bg.5cf603926c0f75d04e76.jpg",
+    "index.html": "/jazzmyomyo_deploy/index.html",
+    "static/media/check.svg": "/jazzmyomyo_deploy/static/media/check.f36d41b47620b6e55da0.svg",
+    "main.4e0f4bbd.css.map": "/jazzmyomyo_deploy/static/css/main.4e0f4bbd.css.map",
+    "main.e9689499.js.map": "/jazzmyomyo_deploy/static/js/main.e9689499.js.map",
+    "453.c86ac780.chunk.js.map": "/jazzmyomyo_deploy/static/js/453.c86ac780.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4e0f4bbd.css",
+    "static/js/main.e9689499.js"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "header": [
+    {
+      "id": "sub01AboutUs",
+      "main": "About us",
+      "link": "aboutUs",
+      "sub": [
+        { "name": "재즈묘묘", "link": "aboutUs" },
+        { "name": "어바웃 묘묘", "link": "myoMyo" },
+        { "name": "인테리어", "link": "interior" }
+      ]
+    },
+    {
+      "id": "sub02Shop",
+      "main": "Shop",
+      "link": "shop",
+      "sub": [
+        { "name": "굿즈", "link": "shop?category=굿즈" },
+        { "name": "LP/CD", "link": "shop?category=음반" }
+      ]
+    },
+    {
+      "id": "sub030Menu",
+      "main": "Menu",
+      "link": "menu",
+      "sub": [
+        { "name": "와인", "link": "wine" },
+        { "name": "주류&음료", "link": "drinks" },
+        { "name": "플래터 & 핑거푸드", "link": "food" },
+        { "name": "묘한 세트", "link": "set" },
+        { "name": "사전주문", "link": "pre" }
+      ]
+    },
+    {
+      "id": "AboutLive",
+      "main": "Schedule",
+      "link": "monthly",
+      "sub": [
+        { "name": "캘린더", "link": "monthly" },
+        { "name": "아티스트 정보", "link": "artist" },
+        { "name": "티켓 예매", "link": "buyTicket" },
+        { "name": "대관 신청", "link": "lental" }
+      ]
+    },
+    {
+      "id": "Faq",
+      "main": "Community",
+      "link": "faq",
+      "sub": [
+        { "name": "공지사항", "link": "ntc" },
+        { "name": "FAQ", "link": "faq" },
+        { "name": "공연 후기", "link": "rev" }
+      ]
+    }
+  ]
+}
